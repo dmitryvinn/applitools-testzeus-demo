@@ -1,1 +1,9 @@
-!/src/test/java/config.properties
+.DS_Store
+.idea/
+*.iml
+target/
+*.class
+.env
+.env.*
+config.properties
+*.log
